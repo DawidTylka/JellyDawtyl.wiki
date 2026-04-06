@@ -1,0 +1,1 @@
+JellyDawtyl jest niezależnym klientem firm trzecich i nie jest oficjalnie powiązany z projektem Jellyfin. Wszystkie znaki towarowe należą do ich odpowiednich właścicieli.
