@@ -19,5 +19,5 @@ JellyDawtyl jest projektem typu Open Source. Główne założenia aplikacji to:
 ## Wsparcie i kontakt
 
 Jeśli znalazłeś błąd w działaniu aplikacji lub masz sugestię dotyczącą nowej funkcjonalności:
-* Przejdź do zakładki **[Issues](https://github.com/TwojNick/JellyDawtyl/issues)** i stwórz nowe zgłoszenie.
+* Przejdź do zakładki **[Issues](https://github.com/DawidTylka/JellyDawtyl/issues)** i stwórz nowe zgłoszenie.
 * Opisz dokładnie problem oraz model urządzenia, na którym on występuje.
